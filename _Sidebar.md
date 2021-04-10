@@ -8,8 +8,7 @@
    - [[Install packages|How-to-install-packages]]
        1. [[FairSoft]]
        2. [[FairRoot]]
-       3. [[Additional libraries]]
-       4. [[ATTPCROOT]]
+       3. [[NSCLDAQ]]
    - [[Basic use of HiRAEVT]]        
 
 - Documentation
