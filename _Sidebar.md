@@ -15,6 +15,7 @@
 - Documentation
    - [[HiRAEVTUnpacker]]
    - [[HiRAEVTMapper]]
-   - [[Detectors]]
-     -[[SimpleDetector]]
+
+- [[Detectors]]
+   - [[SimpleDetector]]
    
