@@ -1,0 +1,19 @@
+HiRAEVTUnpacker
+
+# Using the program
+To run the program or read the TTree, you must make sure all of the environment variables are properly set. This involves making sure the NSCLDAQ and ROOT libraries are on your `LD_LIBRARY_PATH`, and the libraries and executables built by this code are on your `LD_LIBRARY_PATH`, and `PATH`, respectively. If you are working on the NSCL/FRIB cluster fishtank, there are scripts to assist with this. From the source directory run:
+
+```
+source scripts/loadBuster.sh
+source env.sh
+```
+
+## Unpacking data
+The program requires two inputs: a configuration file that specifies the experiment configuration, both file locations and electronics configuration, and the run number to unpack. It outputs a single root file in the output directory of the name `run-[runNum].root`. To run the program, make sure it is on your `PATH` and run:
+
+```
+HiRAEVTUnpacker [config.json] [run number]
+```
+
+## Reading data
+Assuming the required libraries are on your `LD_LIBRARY_PATH`, you should be able to read the data like any other ROOT TTree.  
