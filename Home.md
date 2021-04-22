@@ -4,8 +4,8 @@ This code contains two separate programs, HiRAEVTUnpacker and HiRAEVTMapper. The
 
 The supported electronic (VME) modules are:
 - [[CAEN 7xx]]
-- [[CAEN 1x90 tdc]]
-- [Mysetec MADC32 adc]]
+- [[CAEN 1x90]] tdc
+- Mysetec [[MADC32]] adc
 - [[SIS 3820]] in timestamp mode
 
 The detectors supported are:
