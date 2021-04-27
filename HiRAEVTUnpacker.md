@@ -1,4 +1,6 @@
 # Using the program
+
+## Setting environment variables
 To run the program or read the TTree, you must make sure all of the environment variables are properly set. This involves making sure the NSCLDAQ and ROOT libraries are on your `LD_LIBRARY_PATH`, and the libraries and executables built by this code are on your `LD_LIBRARY_PATH`, and `PATH`, respectively. If you are working on the NSCL/FRIB cluster fishtank, there are scripts to assist with this. From the source directory run:
 
 ```
