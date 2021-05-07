@@ -9,8 +9,7 @@
        1. [[FairSoft]]
        2. [[FairRoot]]
        3. [[NSCLDAQ]]
-       4. [[HiRAEVT]]
-   - [[Basic use of HiRAEVT]]        
+       4. [[HiRAEVT]]     
 
 - Documentation
    - [[HiRAEVTUnpacker]]
