@@ -18,8 +18,8 @@ This is an array of modules to read from the input TTree. Each object is require
 This is an array of detectors to map. There are two required and one optional key:value pair that each detector must have:
 - `"detectorType":type(string)`: Type of the detector class. Must be part of `HTDetectors`
 - `"moduleName":type(string)`: Name of the detector. This will be the name of the branch in the output TTree
-- `"calibrationFile":type(string): Path to the JSON file that contains the calibration data for this detector. The format of the calibration data is specified by the detector.
-- `"calibration":type(JSON object): The JSON object containing the calibration data for this detector. The format of the calibration data is specified by the detector. Will replace the calibrationFile key if both are found.
+- `"calibrationFile":type(string)`: Path to the JSON file that contains the calibration data for this detector. The format of the calibration data is specified by the detector.
+- `"calibration":type(JSON object)`: The JSON object containing the calibration data for this detector. The format of the calibration data is specified by the detector. Will replace the calibrationFile key if both are found.
 
 The other key:value pairs are specified on the relevant detector page on the wiki. 
 
