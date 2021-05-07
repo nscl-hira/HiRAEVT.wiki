@@ -16,6 +16,12 @@
    - [[HiRAEVTUnpacker]]
    - [[HiRAEVTMapper]]
 
-- [[Detectors]]
-   - [[SimpleDetector]]
+- Electronic Modules
+  - [[CAEN 7xx]]
+  - [[CAEN 1x90]] tdc
+  - Mysetec [[MADC32]] adc
+  - [[SIS 3820]] in timestamp mode
+
+- Detectors
+   - [SimpleDetector](HTSimpleDetector)
    
