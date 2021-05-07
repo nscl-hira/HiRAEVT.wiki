@@ -12,7 +12,7 @@ To configure the detecor the following key:value pairs must be specified in the 
 
 Both JSON objects should contain two key:value pairs:
 - `"moduleName":type(string)`: The name of the module to use
-- `"ch":type(int): The channel of the module to use
+- `"ch":type(int)`: The channel of the module to use
 
 ### Calibration 
 
