@@ -10,7 +10,7 @@ source env.sh
 ```
 
 ## Mapping data
-The program requires two inputs: a configuration file that specifies the how the data should be mapped and calibrated, and the run number to map. The file format of the configuration file is detailed [here](mapper-config-file). The program assumes an input file of the form `run-[runNum].root` and outputs a file of the form `runMapped-[runNum].root`. The input/output directories are specified in the configuration file. 
+The program requires two inputs: a configuration file that specifies the how the data should be mapped and calibrated, and the run number to map. The file format of the configuration file is detailed [here](mapper-config-file). The program assumes an input file of the form `run-[runNum].root` and outputs a file of the form `mappedRun-[runNum].root`. The input/output directories are specified in the configuration file. 
 
 ```
 HiRAEVTMapper [config.json] [run number]
